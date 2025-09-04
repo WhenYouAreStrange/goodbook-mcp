@@ -16,7 +16,7 @@ To integrate the Goodbook MCP server with Claude Desktop, add the following to y
   "mcpServers": {
     "goodbook": {
       "command": "node",
-      "args": ["c:/Users/WhenYouAreStrange/Desktop/mcp/src/index.js"],
+      "args": ["c:/указываем-полный-путь-к-файлу/mcp/src/index.js"],
       "env": {}
     }
   }
@@ -32,7 +32,7 @@ To integrate the Goodbook MCP server with Claude Desktop, add the following to y
     "goodbook": {
       "command": "npm",
       "args": ["start"],
-      "cwd": "c:/Users/WhenYouAreStrange/Desktop/mcp",
+      "cwd": "c:/указываем-полный-путь-к-папке/mcp",
       "env": {}
     }
   }
@@ -46,7 +46,7 @@ To integrate the Goodbook MCP server with Claude Desktop, add the following to y
     "goodbook": {
       "command": "npm",
       "args": ["run", "dev"],
-      "cwd": "c:/Users/WhenYouAreStrange/Desktop/mcp",
+      "cwd": "c:/указываем-полный-путь-к-папке/mcp",
       "env": {}
     }
   }
@@ -74,7 +74,7 @@ You can add environment variables if needed:
   "mcpServers": {
     "goodbook": {
       "command": "node",
-      "args": ["c:/Users/WhenYouAreStrange/Desktop/mcp/src/index.js"],
+      "args": ["c:/указываем-полный-путь-к-файлу/mcp/src/index.js"],
       "env": {
         "NODE_ENV": "production",
         "DEBUG": "false"

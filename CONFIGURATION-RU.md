@@ -16,7 +16,7 @@
   "mcpServers": {
     "goodbook": {
       "command": "node",
-      "args": ["c:/Users/WhenYouAreStrange/Desktop/mcp/src/index.js"],
+      "args": ["c:/указываем-полный-путь-к-файлу/mcp/src/index.js"],
       "env": {}
     }
   }
@@ -32,7 +32,7 @@
     "goodbook": {
       "command": "npm",
       "args": ["start"],
-      "cwd": "c:/Users/WhenYouAreStrange/Desktop/mcp",
+      "cwd": "c:/указываем-полный-путь-к-папке/mcp",
       "env": {}
     }
   }
@@ -46,7 +46,7 @@
     "goodbook": {
       "command": "npm",
       "args": ["run", "dev"],
-      "cwd": "c:/Users/WhenYouAreStrange/Desktop/mcp",
+      "cwd": "c:/указываем-полный-путь-к-папке/mcp",
       "env": {}
     }
   }
@@ -76,7 +76,7 @@
   "mcpServers": {
     "goodbook": {
       "command": "node",
-      "args": ["c:/Users/WhenYouAreStrange/Desktop/mcp/src/index.js"],
+      "args": ["c:/указываем-полный-путь-к-файлу/mcp/src/index.js"],
       "env": {
         "NODE_ENV": "production",
         "DEBUG": "false"
@@ -101,13 +101,13 @@
 ### Проверка работы сервера
 Для проверки работы сервера без Claude Desktop:
 ```bash
-cd c:\Users\WhenYouAreStrange\Desktop\mcp
+cd c:\указываем-полный-путь-к-папке\mcp
 npm test
 ```
 
 ### Запуск сервера в фоновом режиме
 ```bash
-cd c:\Users\WhenYouAreStrange\Desktop\mcp
+cd c:\указываем-полный-путь-к-папке\mcp
 npm start
 ```
 

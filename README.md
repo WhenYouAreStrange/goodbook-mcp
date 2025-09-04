@@ -73,7 +73,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "goodbook": {
       "command": "node",
-      "args": ["c:/Users/WhenYouAreStrange/Desktop/mcp/src/index.js"],
+      "args": ["c:/указываем-полный-путь-к-файлу/mcp/src/index.js"],
       "env": {}
     }
   }
