@@ -2,6 +2,10 @@
 
 A modern Model Context Protocol (MCP) server that works exclusively with PDF files containing food service standards and preparation guidelines. Built following MCP best practices with robust input validation and error handling.
 
+<a href="https://glama.ai/mcp/servers/@WhenYouAreStrange/goodbook-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@WhenYouAreStrange/goodbook-mcp/badge" alt="goodbook-mcp MCP server" />
+</a>
+
 ## Overview
 
 The Goodbook MCP server allows AI assistants to query and retrieve information from food service documentation, including:
